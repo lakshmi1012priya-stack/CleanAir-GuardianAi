@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom Bento Grid Card Styles */
+.bento-card {
+  background: rgba(10, 15, 30, 0.55);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: 1.5rem; /* rounded-3xl */
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bento-card:hover {
+  border-color: rgba(16, 185, 129, 0.25);
+  box-shadow: 0 0 30px rgba(16, 185, 129, 0.04), inset 0 0 0 1px rgba(16, 185, 129, 0.05);
+  transform: translateY(-2px);
+}
+
+.bento-card-indigo:hover {
+  border-color: rgba(129, 140, 248, 0.25);
+  box-shadow: 0 0 30px rgba(129, 140, 248, 0.04), inset 0 0 0 1px rgba(129, 140, 248, 0.05);
+}
+
+.bento-card-pink:hover {
+  border-color: rgba(244, 63, 94, 0.25);
+  box-shadow: 0 0 30px rgba(244, 63, 94, 0.04), inset 0 0 0 1px rgba(244, 63, 94, 0.05);
+}
+
+.bento-card-cyan:hover {
+  border-color: rgba(6, 182, 212, 0.25);
+  box-shadow: 0 0 30px rgba(6, 182, 212, 0.04), inset 0 0 0 1px rgba(6, 182, 212, 0.05);
+}
+
+/* Custom scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

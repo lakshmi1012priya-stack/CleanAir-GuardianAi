@@ -1,0 +1,6 @@
+{
+  "name": "CleanAir Guardian AI",
+  "description": "An AI-powered Environmental Health Assistant combining IoT simulation, location tracking, real-time pollution maps, route planning, personalized health guidance, and smart city dashboards.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
